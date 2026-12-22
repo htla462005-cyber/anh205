@@ -1,0 +1,43 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    font-family: Arial;
+    background: #eee;
+}
+
+.khung {
+    width: 650px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+}
+
+.tieude {
+    text-align: center;
+    color: blue;
+}
+
+.noidung {
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 10px;
+}
+
+input[type="button"] {
+    background: blue;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+.thongbao {
+    color: green;
+}
+
