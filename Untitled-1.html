@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Phiếu đăng ký</title>
+    <link rel="stylesheet" href="styles/default1.css">
+    <script src="scripts/taitrang.js"></script>
+</head>
+<body>
+    <div class="khung">
+        <div class="tieude">
+            <h1>Phiếu đăng ký tham gia chương trình khuyến mãi</h1>
+        </div>
+
+        <div class="noidung">
+            <form name="phieu">
+                <table border="1">
+                    <tr><td>Họ và tên</td><td><input name="hoten"></td></tr>
+                    <tr><td>Địa chỉ</td><td><input name="diachi"></td></tr>
+                    <tr><td>Điện thoại</td><td><input name="dienthoai"></td></tr>
+                    <tr><td>Phái</td><td><input type="radio" name="phai" checked>Nam <input type="radio" name="phai">Nữ</td></tr>
+                    <tr><td>Số người dự đoán tham gia</td><td><input name="songuoi"></td></tr>
+                    <tr><td colspan="2" align="center"><input type="button" value="Đồng ý" onclick="kiemtra()&&dongy()"></td></tr>
+                    <tr><td colspan="2" align="center"><p class="thongbao"></p></td></tr>
+                </table>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
