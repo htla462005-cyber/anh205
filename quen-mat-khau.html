@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Quên mật khẩu | AK Mobile</title>
+  <link href="favicon.png" rel="icon" type="image/png"/>
+  <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="styles/giao-dien.css" rel="stylesheet"/>
+  <meta content="Khôi phục mật khẩu tài khoản AK Mobile." name="description"/>
+ </head>
+ <body data-trang="quen-mat-khau">
+  <header class="dau-trang">
+   <div class="thanh-tren">
+    <a class="logo" href="index.html"><img alt="AK Mobile" src="images/ak-mobile-logo.png"/></a>
+    <form action="danh-muc-san-pham.html" class="tim-kiem" method="get">
+     <input aria-label="Tìm kiếm điện thoại" id="o-tim-kiem" name="q" placeholder="Tìm tên điện thoại, hãng hoặc dòng máy..." type="search"/>
+     <button aria-label="Tìm kiếm" type="submit">⌕</button>
+    </form>
+    <div aria-label="Tài khoản và giỏ hàng" class="nhom-tai-khoan">
+     <a aria-label="Giỏ hàng" class="nut-tai-khoan nut-tai-khoan-gio" href="gio-hang.html">
+      <img alt="" src="images/gio-hang-icon.png"/><span>Giỏ hàng</span><span id="so-gio">0</span>
+     </a>
+    </div>
+    <button aria-expanded="false" aria-label="Mở menu" class="nut-menu" id="nut-menu" type="button">☰</button>
+   </div>
+   <nav aria-label="Điều hướng chính" class="menu-chinh" id="menu-chinh">
+    <a href="index.html">Trang chủ</a><a href="gioi-thieu.html">Giới thiệu</a><a href="danh-muc-san-pham.html">Danh mục sản phẩm</a><a href="chi-tiet-san-pham.html">Chi tiết sản phẩm</a><a href="lien-he.html">Liên hệ</a>
+   </nav>
+  </header>
+  <main class="khung-form">
+   <section class="the-form">
+    <div class="form-dau"><h1>Quên mật khẩu</h1><p>Khôi phục bằng số điện thoại hoặc email đã đăng ký. Bản hiện tại tạo OTP thử nghiệm trên trình duyệt, chưa gửi SMS/Email thật.</p></div>
+    <form id="form-quen-mat-khau" novalidate>
+     <div class="nhom-che-do-dang-nhap" role="group" aria-label="Chọn thông tin khôi phục">
+      <button class="nut-che-do-dang-nhap dang-chon" type="button" data-recovery-mode="phone" aria-pressed="true">Số điện thoại</button>
+      <button class="nut-che-do-dang-nhap" type="button" data-recovery-mode="email" aria-pressed="false">Email</button>
+     </div>
+     <p class="huong-dan-tuong-tac" id="huong-dan-quen-mat-khau" aria-live="polite">Chọn thông tin bạn đã dùng khi đăng ký.</p>
+     <label id="nhan-dinh-danh-khoi-phuc" for="dinh-danh-khoi-phuc">Số điện thoại
+      <input autocomplete="tel" id="dinh-danh-khoi-phuc" inputmode="numeric" maxlength="10" name="dinhDanh" required type="tel"/>
+     </label>
+     <button class="nut nut-phu nut-rong" id="gui-otp-khoi-phuc" type="button">Tạo mã OTP</button>
+     <p class="thong-bao-otp-mo-phong" id="thong-bao-otp-khoi-phuc" aria-live="polite"></p>
+     <div id="khu-dat-lai-mat-khau" class="an">
+      <label for="ma-otp-khoi-phuc">Mã OTP
+       <input autocomplete="one-time-code" id="ma-otp-khoi-phuc" inputmode="numeric" maxlength="6" name="maOtp" pattern="[0-9]{6}" type="text"/>
+      </label>
+      <label for="mat-khau-moi">Mật khẩu mới
+       <input autocomplete="new-password" id="mat-khau-moi" minlength="8" name="matKhauMoi" type="password"/>
+      </label>
+      <label for="xac-nhan-mat-khau-moi">Nhập lại mật khẩu mới
+       <input autocomplete="new-password" id="xac-nhan-mat-khau-moi" name="xacNhanMatKhauMoi" type="password"/>
+      </label>
+      <button class="nut nut-chinh nut-rong" type="submit">Đặt lại mật khẩu</button>
+     </div>
+     <p aria-live="polite" class="thong-bao-form" id="thong-bao-form"></p>
+    </form>
+    <div class="lien-ket-form"><a href="dang-nhap.html">Quay lại đăng nhập</a></div>
+   </section>
+  </main>
+  <footer class="chan-trang">
+   <div class="chan-noi-dung">
+    <div><img alt="AK Mobile" class="logo-chan" src="images/ak-mobile-logo.png"/><p>AK Mobile - Điện thoại phù hợp với nhu cầu mỗi ngày.</p></div>
+    <div><h3>Khám phá</h3><a href="index.html">Trang chủ</a><a href="gioi-thieu.html">Giới thiệu</a><a href="danh-muc-san-pham.html">Danh mục sản phẩm</a><a href="chi-tiet-san-pham.html">Chi tiết sản phẩm</a></div>
+    <div><h3>Hỗ trợ</h3><a href="dang-ky.html">Đăng ký</a><a href="gio-hang.html">Giỏ hàng</a><a href="lien-he.html">Liên hệ</a></div>
+   </div>
+   <div class="ban-quyen">© 2026 AK Mobile. Được tạo bởi Hoàng Thị Lan Anh và Phạm Cao Kỳ.</div>
+  </footer>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/jquery-4.1.0.js"></script>
+  <script src="scripts/du-lieu.js"></script>
+  <script src="scripts/chuc-nang.js"></script>
+ </body>
+</html>

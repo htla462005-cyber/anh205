@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản lý & báo cáo | AK Mobile</title><link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"><link href="styles/giao-dien.css" rel="stylesheet"></head>
+<body data-trang="quan-tri">
+<header class="dau-trang"><div class="thanh-tren"><a class="logo" href="index.html"><img alt="AK Mobile" src="images/ak-mobile-logo.png"></a><div class="nhom-tai-khoan"><a class="nut-tai-khoan" href="dang-nhap.html">Đăng nhập</a></div><button class="nut-menu" id="nut-menu" aria-label="Mở menu" aria-expanded="false">☰</button></div>
+<nav class="menu-chinh" id="menu-chinh"><a href="index.html">Trang chủ</a><a href="dang-nhap.html">Đăng nhập</a><a href="dang-ky.html">Đăng ký</a></nav></header>
+<main class="khung-quan-tri">
+ <div class="duong-dan"><a href="index.html">Trang chủ</a><span>/</span><span>Quản lý &amp; báo cáo</span></div>
+ <section class="the-form">
+  <div class="form-dau"><h1>Quản lý AK Mobile</h1><p>Bảng tổng hợp dữ liệu bán hàng lưu trên trình duyệt hiện tại.</p></div>
+  <p class="canh-bao-demo"><strong>Lưu ý:</strong> Đây là trang quản trị demo phía trình duyệt, không có phân quyền bảo mật và dữ liệu không đồng bộ giữa thiết bị. Không dùng để quản lý cửa hàng thực tế trước khi kết nối máy chủ và đăng nhập quản trị.</p>
+  <div class="the-so-lieu"><article><span>Doanh thu hôm nay</span><strong id="doanh-thu-hom-nay">0đ</strong></article><article><span>Lượt bán hôm nay</span><strong id="luot-ban-hom-nay">0</strong></article><article><span>Số đơn hôm nay</span><strong id="so-don-hom-nay">0</strong></article></div>
+  <div class="tieu-de-quan-tri"><h2>Đơn hàng hôm nay</h2><button class="nut nut-phu" id="xuat-bao-cao">Xuất Excel (CSV)</button></div>
+  <div class="bang-cuon"><table class="bang-quan-tri"><thead><tr><th>Thời gian</th><th>Mã đơn</th><th>Khách hàng</th><th>Doanh thu</th><th>Số lượng</th></tr></thead><tbody id="ds-don-hang"><tr><td colspan="5">Đang tải...</td></tr></tbody></table></div>
+  <div class="tieu-de-quan-tri"><h2>Quản lý tài khoản đã đăng ký</h2><button class="nut nut-phu" id="xuat-tai-khoan">Xuất danh sách tài khoản</button></div>
+  <div class="bang-cuon"><table class="bang-quan-tri"><thead><tr><th>ID</th><th>Họ tên</th><th>Điện thoại</th><th>Email</th><th>Ngày tạo</th></tr></thead><tbody id="danh-sach-tai-khoan"></tbody></table></div>
+  <div class="tieu-de-quan-tri"><h2>Lời gửi gắm của khách hàng</h2><button class="nut nut-phu" id="xuat-loi-nhan">Xuất lời gửi gắm Excel (CSV)</button></div>
+  <p class="chu-nho">Các lời nhắn gửi từ biểu mẫu Liên hệ được tổng hợp thành tệp CSV có thể mở bằng Excel.</p>
+  <div class="lien-ket-form"><a href="dang-nhap.html">← Quay lại đăng nhập</a></div>
+ </section>
+</main>
+<footer class="chan-trang"><div class="ban-quyen">© 2026 AK Mobile</div></footer>
+<script src="scripts/du-lieu.js"></script><script src="scripts/chuc-nang.js"></script></body></html>

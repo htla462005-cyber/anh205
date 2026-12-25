@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Liên hệ | AK Mobile
+  </title>
+  <meta content="Thông tin liên hệ và biểu mẫu gửi lời nhắn đến AK Mobile." name="description"/>
+  <link href="favicon.png" rel="icon" type="image/png"/>
+  <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="styles/giao-dien.css" rel="stylesheet"/>
+ </head>
+ <body data-trang="lien-he">
+  <header class="dau-trang">
+   <div class="thanh-tren">
+    <a class="logo" href="index.html">
+     <img alt="AK Mobile" src="images/ak-mobile-logo.png"/>
+    </a>
+    <form action="danh-muc-san-pham.html" class="tim-kiem" method="get">
+     <input aria-label="Tìm kiếm điện thoại" id="o-tim-kiem" name="q" placeholder="Tìm tên điện thoại, hãng hoặc dòng máy..." type="search"/>
+     <button aria-label="Tìm kiếm" type="submit">
+      ⌕
+     </button>
+    </form>
+    <div aria-label="Tài khoản và giỏ hàng" class="nhom-tai-khoan">
+     <a aria-label="Giỏ hàng" class="nut-tai-khoan nut-tai-khoan-gio" href="gio-hang.html">
+      <img alt="" src="images/gio-hang-icon.png"/>
+      <span>Giỏ hàng</span>
+      <span id="so-gio">0</span>
+     </a>
+    </div>
+    <button aria-expanded="false" aria-label="Mở menu" class="nut-menu" id="nut-menu" type="button">
+     ☰
+    </button>
+   </div>
+   <nav aria-label="Điều hướng chính" class="menu-chinh" id="menu-chinh">
+    <a href="index.html">Trang chủ</a>
+    <a href="gioi-thieu.html">Giới thiệu</a>
+    <a href="danh-muc-san-pham.html">Danh mục sản phẩm</a>
+    <a href="chi-tiet-san-pham.html">Chi tiết sản phẩm</a>
+    
+    
+    <a href="lien-he.html">Liên hệ</a>
+   </nav>
+  </header>
+  <main class="khung-noi-dung">
+   <div class="duong-dan">
+    <a href="index.html">
+     Trang chủ
+    </a>
+    <span>
+     /
+    </span>
+    <span>
+     Liên hệ
+    </span>
+   </div>
+   <div class="tieu-de-trang">
+    <span class="nhan-nho">
+     AK MOBILE
+    </span>
+    <h1>
+     Liên hệ với chúng tôi
+    </h1>
+    <p>
+     Gửi lời nhắn qua biểu mẫu hoặc tham khảo thông tin liên hệ bên dưới.
+    </p>
+   </div>
+   <div class="row g-4 align-items-start">
+    <section class="col-lg-5">
+     <div class="thong-tin-lien-he">
+      <h2>
+       Thông tin liên hệ
+      </h2>
+      <div class="dong-lien-he">
+       <strong>
+        Điện thoại
+       </strong>
+       <a href="tel:0967123456">
+        0967 123 456
+       </a>
+      </div>
+      <div class="dong-lien-he">
+       <strong>
+        Địa chỉ
+       </strong>
+       <p>
+        Phường Rạch Dừa, Thành phố Hồ Chí Minh.
+       </p>
+      </div>
+      <div class="dong-lien-he">
+       <strong>
+        Hỗ trợ
+       </strong>
+       <p>
+        Vui lòng để lại nội dung, AK Mobile sẽ tiếp nhận thông tin trên biểu mẫu này.
+       </p>
+      </div>
+     </div>
+    </section>
+    <section class="col-lg-7">
+     <form class="form-lien-he" id="form-lien-he">
+      <h2>
+       Gửi lời nhắn
+      </h2>
+      <div class="row g-3">
+       <div class="col-md-6">
+        <label for="ho-ten-lien-he">
+         Họ và tên
+        </label>
+        <input autocomplete="name" id="ho-ten-lien-he" name="hoTen" required="" type="text"/>
+       </div>
+       <div class="col-md-6">
+        <label for="email-lien-he">
+         Email
+        </label>
+        <input autocomplete="email" id="email-lien-he" maxlength="254" name="email" required="" title="Vui lòng nhập địa chỉ Gmail có dạng ten@gmail.com." type="email"/>
+       </div>
+       <div class="col-12">
+        <label for="chu-de-lien-he">
+         Chủ đề
+        </label>
+        <input id="chu-de-lien-he" name="chuDe" required="" type="text"/>
+       </div>
+       <div class="col-12">
+        <label for="noi-dung-lien-he">
+         Nội dung
+        </label>
+        <textarea id="noi-dung-lien-he" name="noiDung" required="" rows="5"></textarea>
+       </div>
+       <div class="col-12">
+        <button class="nut nut-chinh" type="submit">
+         Gửi liên hệ
+        </button>
+        <p aria-live="polite" class="thong-bao-form" id="thong-bao-lien-he">
+        </p>
+       </div>
+      </div>
+     </form>
+    </section>
+   </div>
+  </main>
+  <footer class="chan-trang">
+   <div class="chan-noi-dung">
+    <div>
+     <img alt="AK Mobile" class="logo-chan" src="images/ak-mobile-logo.png"/>
+     <p>AK Mobile - Điện thoại phù hợp với nhu cầu mỗi ngày.</p>
+    </div>
+    <div>
+     <h3>Khám phá</h3>
+     <a href="index.html">Trang chủ</a>
+     <a href="gioi-thieu.html">Giới thiệu</a>
+     <a href="danh-muc-san-pham.html">Danh mục sản phẩm</a>
+     <a href="chi-tiet-san-pham.html">Chi tiết sản phẩm</a>
+    </div>
+    <div>
+     <h3>Hỗ trợ</h3>
+     <a href="dang-ky.html">Đăng ký</a>
+     <a href="gio-hang.html">Giỏ hàng</a>
+     <a href="lien-he.html">Liên hệ</a>
+    </div>
+   </div>
+   <div class="ban-quyen">© 2026 AK Mobile. Được tạo bởi Hoàng Thị Lan Anh và Phạm Cao Kỳ.</div>
+  </footer>
+  <script src="bootstrap/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="scripts/jquery-4.1.0.js">
+  </script>
+  <script src="scripts/du-lieu.js">
+  </script>
+  <script src="scripts/chuc-nang.js">
+  </script>
+ </body>
+</html>
+
